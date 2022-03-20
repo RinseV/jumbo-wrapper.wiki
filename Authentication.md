@@ -1,7 +1,8 @@
 **NOTE**: Authentication using username/password is currently not working, for more info, see [here](https://github.com/RinseV/jumbo-wrapper/issues/1)
 
 ## Options
-### Username, password
+You can authenticate using either your username / password combination (**NOTE**: not working) or by providing your access token.
+### Username, password (NOT WORKING)
 To authenticate with username and password, you can simply create a Jumbo object as follows:
 ```typescript
 const jumbo = new Jumbo({ username, password });
@@ -9,7 +10,7 @@ const jumbo = new Jumbo({ username, password });
 I'd recommend to put your username and password into an `.env` file and then to initialize the object with your environment variables.
 
 ### Token
-Since the username / password authentication is currently not working, you can use your access token to authenticate instead:
+As an alternative, you can use your access token to authenticate instead:
 ```typescript
 const jumbo = new Jumbo({ token });
 ```
