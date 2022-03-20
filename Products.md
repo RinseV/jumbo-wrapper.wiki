@@ -83,7 +83,7 @@ These are all of the available diet filters you can use to filter products on di
 ```
 These are all of the available allergen filters you can use to **exclude** allergens from products.
 
-# Interfaces
+## Interfaces
 ### ProductModel
 ```typescript
 {
